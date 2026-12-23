@@ -1,0 +1,10 @@
+*.ipr
+*.iml
+*.iws
+target/
+.idea/
+.classpath
+.settings/
+.project
+build/
+bin/
